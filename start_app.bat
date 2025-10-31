@@ -1,0 +1,3 @@
+@echo off
+echo Starting the Financial Analysis App...
+streamlit run app.py
